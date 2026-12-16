@@ -1,8 +1,8 @@
 import os
-n=os.environ.get('MAKEFUN_INPUT_DIR','/input');c,=os.listdir(n);p=open(n+'/'+c).read().split();w=open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+c[:-2]+'out','w');i=1
-while p[i:]:
- j=int(p[i]);k=len(p[i:=i+2])+1;s=list('#'.join(p[i:(i:=i+j)])+k*'#');b=s.index('E');e=[s.index('S')];r=[0]*len(s)
- for a in e:
-  for d in a-k,a+k,a-1,a+1:
-   if s[d]>'#':r[d]=r[a]+1;s[d]='';e+=[d]
- print(r[b] or -1, file=w)
+u=os.environ.get('MAKEFUN_INPUT_DIR','/input');z,=os.listdir(u);t=open(u+'/'+z).read().split();w=open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+z[:-2]+'out','w');i=1
+while t[i:]:
+ h=int(t[i]);m=len(t[i:=i+2])+1;l=list('#'.join(t[i:(i:=i+h)])+m*'#');q=l.index('E');v=[l.index('S')];o=[0]*len(l)
+ for a in v:
+  for d in a+m,a-m,a+1,a-1:
+   if l[d]>'#':o[d]=o[a]+1;l[d]='';v+=[d]
+ print(o[q] or -1, file=w)
